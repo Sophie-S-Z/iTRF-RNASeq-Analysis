@@ -1,7 +1,6 @@
 # iTRF RNASeq Exploratory Analysis
 
-**STAT W4249 — Statistical Consulting Practicum, Spring 2025**
-Columbia University, Department of Statistics
+**STAT UN2109 - Statistical Consulting Practicum, Spring 2026**
 
 ## Project Background
 
